@@ -1,0 +1,6 @@
+config.php
+.env
+uploads/products/*
+uploads/avatars/*
+!uploads/products/.gitkeep
+!uploads/avatars/.gitkeep

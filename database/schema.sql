@@ -1,0 +1,1 @@
+-- Chứa câu lệnh SQL tạo bảng 
